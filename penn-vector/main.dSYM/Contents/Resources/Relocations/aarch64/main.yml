@@ -1,0 +1,20 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     main
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x100000460, symSize: 0x240 }
+  - { offset: 0x5B, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x100000460, symSize: 0x240 }
+  - { offset: 0x1A6, size: 0x8, addend: 0x0, symName: _vec_new, symObjAddr: 0x0, symBinAddr: 0x1000006A0, symSize: 0x88 }
+  - { offset: 0x1C2, size: 0x8, addend: 0x0, symName: _vec_new, symObjAddr: 0x0, symBinAddr: 0x1000006A0, symSize: 0x88 }
+  - { offset: 0x207, size: 0x8, addend: 0x0, symName: _vec_get, symObjAddr: 0x88, symBinAddr: 0x100000728, symSize: 0x54 }
+  - { offset: 0x23D, size: 0x8, addend: 0x0, symName: _vec_set, symObjAddr: 0xDC, symBinAddr: 0x10000077C, symSize: 0x8C }
+  - { offset: 0x27D, size: 0x8, addend: 0x0, symName: _vec_push_back, symObjAddr: 0x168, symBinAddr: 0x100000808, symSize: 0xA0 }
+  - { offset: 0x2AF, size: 0x8, addend: 0x0, symName: _vec_resize, symObjAddr: 0x208, symBinAddr: 0x1000008A8, symSize: 0x88 }
+  - { offset: 0x2EF, size: 0x8, addend: 0x0, symName: _vec_pop_back, symObjAddr: 0x290, symBinAddr: 0x100000930, symSize: 0xA0 }
+  - { offset: 0x317, size: 0x8, addend: 0x0, symName: _vec_insert, symObjAddr: 0x330, symBinAddr: 0x1000009D0, symSize: 0x120 }
+  - { offset: 0x357, size: 0x8, addend: 0x0, symName: _vec_erase, symObjAddr: 0x450, symBinAddr: 0x100000AF0, symSize: 0xE8 }
+  - { offset: 0x389, size: 0x8, addend: 0x0, symName: _vec_clear, symObjAddr: 0x538, symBinAddr: 0x100000BD8, symSize: 0x88 }
+  - { offset: 0x3C9, size: 0x8, addend: 0x0, symName: _vec_destroy, symObjAddr: 0x5C0, symBinAddr: 0x100000C60, symSize: 0x48 }
+  - { offset: 0x49C, size: 0x8, addend: 0x0, symName: _print_and_abort, symObjAddr: 0x0, symBinAddr: 0x100000CA8, symSize: 0xB4 }
+  - { offset: 0x4C6, size: 0x8, addend: 0x0, symName: _print_and_abort, symObjAddr: 0x0, symBinAddr: 0x100000CA8, symSize: 0xB4 }
+...
